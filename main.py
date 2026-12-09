@@ -18,6 +18,8 @@ The script is deliberately boring: it checks the line against the
 competition's gate (1 to 200 characters, one line, not blank), creates
 the output folder, and writes the file. It reads nothing, calls no
 network, rolls no dice, and needs only the Python standard library.
+The output is always exactly the LINE constant above — nothing is
+templated, sampled, or derived from the clock, so every run agrees.
 """
 
 import os
